@@ -1,0 +1,10 @@
+name: ara3283
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Papermaking Technique Coach — builds a timed step-by-step session plan for papermaking practice, with rest blocks (ARA 3283, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3283:
+    main: src/main.cr
